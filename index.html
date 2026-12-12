@@ -48,34 +48,34 @@
     }
     window.addEventListener('error', function (e) {
       var t = e && e.target;
-      if (t && t.tagName === 'SCRIPT') return fail('Grindlane Gym no pudo iniciarse en este navegador.', 'No se pudo cargar ' + (t.src || 'un script'));
+      if (t && t.tagName === 'SCRIPT') return fail('Pipe Gym no pudo iniciarse en este navegador.', 'No se pudo cargar ' + (t.src || 'un script'));
       if (!e || !e.message) return;
       last = e.message + (e.filename ? ' at ' + e.filename.split('/').pop() + ':' + e.lineno : '');
-      if (/SyntaxError|Unexpected|Invalid regular expression/i.test(e.message)) fail('Grindlane Gym no pudo iniciarse en este navegador.', last);
+      if (/SyntaxError|Unexpected|Invalid regular expression/i.test(e.message)) fail('Pipe Gym no pudo iniciarse en este navegador.', last);
     }, true);
     window.addEventListener('unhandledrejection', function (e) {
       var r = e && e.reason;
       if (r) last = String((r && r.message) || r);
     });
     setTimeout(function () {
-      fail(last ? 'Grindlane Gym no pudo iniciarse en este navegador.' : 'Grindlane Gym tarda demasiado en iniciarse.', last);
+      fail(last ? 'Pipe Gym no pudo iniciarse en este navegador.' : 'Pipe Gym tarda demasiado en iniciarse.', last);
     }, 10000);
   })();
 </script>
-<title>Grindlane Gym</title>
+<title>Pipe Gym</title>
 <meta name="description" content="Personal gym & body weight tracker">
 <meta name="theme-color" content="#0c0e12">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Grindlane Gym">
+<meta name="apple-mobile-web-app-title" content="Pipe Gym">
 <!-- use-credentials: browsers fetch the manifest without cookies, even same-origin; behind an auth
      proxy (Authelia, Cloudflare Access, Teleport…) that fetch is a login redirect and the Home Screen
      icon comes out generic. iOS 26 reads the icon from the manifest, so this is where it shows. -->
 <link rel="manifest" href="manifest.json" crossorigin="use-credentials">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-180.png">
-  <script type="module" crossorigin src="./assets/index-D_Jlm_IU.js"></script>
+  <script type="module" crossorigin src="./assets/index-DyeCHFIc.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-XKyaHtl9.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CRzLMJPS.js">
   <link rel="modulepreload" crossorigin href="./assets/i18n-core-C8WBxnla.js">
@@ -84,67 +84,67 @@
   <link rel="modulepreload" crossorigin href="./assets/measurements-BsyRZUS-.js">
   <link rel="modulepreload" crossorigin href="./assets/plates-CEO_eaCX.js">
   <link rel="modulepreload" crossorigin href="./assets/net-log-dUhEOmtE.js">
-  <link rel="modulepreload" crossorigin href="./assets/capacitor-fetch-DaTUjdja.js">
-  <link rel="modulepreload" crossorigin href="./assets/coach-secrets-BlrEvuij.js">
+  <link rel="modulepreload" crossorigin href="./assets/capacitor-fetch-BgTSbz2g.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-secrets-fA--Ezrp.js">
   <link rel="modulepreload" crossorigin href="./assets/build-caps-25KDbZT_.js">
   <link rel="modulepreload" crossorigin href="./assets/media-refs-DxhNxIu_.js">
-  <link rel="modulepreload" crossorigin href="./assets/mobile-CtQgOX5v.js">
-  <link rel="modulepreload" crossorigin href="./assets/api-CPWagn2o.js">
+  <link rel="modulepreload" crossorigin href="./assets/mobile-DcElVguA.js">
+  <link rel="modulepreload" crossorigin href="./assets/api-BsQklLzb.js">
   <link rel="modulepreload" crossorigin href="./assets/accent-Ck18v2p7.js">
-  <link rel="modulepreload" crossorigin href="./assets/sync-merge-DlZgiple.js">
-  <link rel="modulepreload" crossorigin href="./assets/ex-unit-D89o9lNx.js">
+  <link rel="modulepreload" crossorigin href="./assets/sync-merge-CqM3WBxp.js">
+  <link rel="modulepreload" crossorigin href="./assets/ex-unit-qndyhLIW.js">
   <link rel="modulepreload" crossorigin href="./assets/onerm-BnWrtohW.js">
-  <link rel="modulepreload" crossorigin href="./assets/health-connect-D3COFZQY.js">
+  <link rel="modulepreload" crossorigin href="./assets/health-connect-UxCQOBiy.js">
   <link rel="modulepreload" crossorigin href="./assets/vitals-BwiM9g0a.js">
-  <link rel="modulepreload" crossorigin href="./assets/health-sync-azZv0UMb.js">
-  <link rel="modulepreload" crossorigin href="./assets/media-store-fs-BsHm767q.js">
-  <link rel="modulepreload" crossorigin href="./assets/media-store-B45gpuuK.js">
-  <link rel="modulepreload" crossorigin href="./assets/media-owed-H4aozmZF.js">
+  <link rel="modulepreload" crossorigin href="./assets/health-sync-Uy69NPlx.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-store-fs-NTGVA-h0.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-store-CoIvN61Z.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-owed-BZveWlII.js">
   <link rel="modulepreload" crossorigin href="./assets/finish-workout-CAg7twDq.js">
-  <link rel="modulepreload" crossorigin href="./assets/backfill-bSUiC9gM.js">
-  <link rel="modulepreload" crossorigin href="./assets/workout-date-kQ_SEUUp.js">
-  <link rel="modulepreload" crossorigin href="./assets/oidc-app-CG6YYB-k.js">
-  <link rel="modulepreload" crossorigin href="./assets/remote-3FGShCqG.js">
-  <link rel="modulepreload" crossorigin href="./assets/coach-device-CNDnr8gB.js">
-  <link rel="modulepreload" crossorigin href="./assets/useStore-BMN__KCx.js">
+  <link rel="modulepreload" crossorigin href="./assets/backfill-yJQGLdqB.js">
+  <link rel="modulepreload" crossorigin href="./assets/workout-date-DMGAmpDx.js">
+  <link rel="modulepreload" crossorigin href="./assets/oidc-app-D34W-J-l.js">
+  <link rel="modulepreload" crossorigin href="./assets/remote-gEoroVyl.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-device-DmH3vHsL.js">
+  <link rel="modulepreload" crossorigin href="./assets/useStore-BQK2y9DZ.js">
   <link rel="modulepreload" crossorigin href="./assets/chunk-OB3PAWPO-DIRm6Ovo.js">
   <link rel="modulepreload" crossorigin href="./assets/rest-sounds-DpCh4DrF.js">
-  <link rel="modulepreload" crossorigin href="./assets/sound-C_7EpunU.js">
-  <link rel="modulepreload" crossorigin href="./assets/rest-alert-C369kv9d.js">
+  <link rel="modulepreload" crossorigin href="./assets/sound-DHDYFMVZ.js">
+  <link rel="modulepreload" crossorigin href="./assets/rest-alert-Txcy7Loj.js">
   <link rel="modulepreload" crossorigin href="./assets/user-sounds-DHLL8UMv.js">
   <link rel="modulepreload" crossorigin href="./assets/supersetFlow-Bb6WTO2B.js">
   <link rel="modulepreload" crossorigin href="./assets/voice-clips-BYqbv3qq.js">
-  <link rel="modulepreload" crossorigin href="./assets/useUI-BmOJa83W.js">
+  <link rel="modulepreload" crossorigin href="./assets/useUI-BIPEgg0e.js">
   <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-LKYXHABd.js">
   <link rel="modulepreload" crossorigin href="./assets/ui-QrLTc3K_.js">
-  <link rel="modulepreload" crossorigin href="./assets/session-start-SS4gRqzG.js">
+  <link rel="modulepreload" crossorigin href="./assets/session-start-CTnO0FS-.js">
   <link rel="modulepreload" crossorigin href="./assets/session-noprog-DuO9P8EC.js">
   <link rel="modulepreload" crossorigin href="./assets/forgotten-workout-DSm7tjsK.js">
   <link rel="modulepreload" crossorigin href="./assets/anim-quality-W-wmPJMZ.js">
-  <link rel="modulepreload" crossorigin href="./assets/circuit-2miAu1a2.js">
-  <link rel="modulepreload" crossorigin href="./assets/watch-sync-CmqYOzrb.js">
-  <link rel="modulepreload" crossorigin href="./assets/streak-icons-CNX7uF3G.js">
-  <link rel="modulepreload" crossorigin href="./assets/gym-reminder-BU83LvP1.js">
+  <link rel="modulepreload" crossorigin href="./assets/circuit-C5udMBAo.js">
+  <link rel="modulepreload" crossorigin href="./assets/watch-sync-DQSurfpC.js">
+  <link rel="modulepreload" crossorigin href="./assets/streak-icons-DkkCqZXO.js">
+  <link rel="modulepreload" crossorigin href="./assets/gym-reminder-C1NRkvUD.js">
   <link rel="modulepreload" crossorigin href="./assets/platform-now-CIGTrnA-.js">
   <link rel="modulepreload" crossorigin href="./assets/media-prefetch-1AQTwyCv.js">
   <link rel="modulepreload" crossorigin href="./assets/media-limits-QF4NqG45.js">
-  <link rel="modulepreload" crossorigin href="./assets/media-sync-DrxlQ0V2.js">
-  <link rel="modulepreload" crossorigin href="./assets/day-photos-CzcOIoIY.js">
-  <link rel="modulepreload" crossorigin href="./assets/channel-CMWd_pN2.js">
-  <link rel="modulepreload" crossorigin href="./assets/plan-share-B5cm40HE.js">
+  <link rel="modulepreload" crossorigin href="./assets/media-sync-Cfig3Qpk.js">
+  <link rel="modulepreload" crossorigin href="./assets/day-photos-CbK1M9bp.js">
+  <link rel="modulepreload" crossorigin href="./assets/channel-pD6SvM7G.js">
+  <link rel="modulepreload" crossorigin href="./assets/plan-share-Dh-a96w6.js">
   <link rel="modulepreload" crossorigin href="./assets/equipment-BRnQSx1o.js">
   <link rel="modulepreload" crossorigin href="./assets/starter-plans-BH2OJd49.js">
   <link rel="modulepreload" crossorigin href="./assets/starter-ElatEdz8.js">
-  <link rel="modulepreload" crossorigin href="./assets/set-videos-DDEE0oFj.js">
-  <link rel="modulepreload" crossorigin href="./assets/DurationWheel-B-14KtiX.js">
+  <link rel="modulepreload" crossorigin href="./assets/set-videos-Bmo_GOHz.js">
+  <link rel="modulepreload" crossorigin href="./assets/DurationWheel-BED08NhM.js">
   <link rel="modulepreload" crossorigin href="./assets/routine-library-DoFfgL5X.js">
-  <link rel="modulepreload" crossorigin href="./assets/share-image-ScVqyyuw.js">
-  <link rel="modulepreload" crossorigin href="./assets/sheets-CglQhstF.js">
+  <link rel="modulepreload" crossorigin href="./assets/share-image-nI1HAcMT.js">
+  <link rel="modulepreload" crossorigin href="./assets/sheets-CkWsGgaQ.js">
   <link rel="modulepreload" crossorigin href="./assets/qr-DLI9hK_A.js">
   <link rel="modulepreload" crossorigin href="./assets/QrCanvas-_z6kE_RD.js">
-  <link rel="modulepreload" crossorigin href="./assets/MobileOnboarding-BlaE3yfr.js">
+  <link rel="modulepreload" crossorigin href="./assets/MobileOnboarding-DionzqCU.js">
   <link rel="modulepreload" crossorigin href="./assets/categories-BNTX23tR.js">
-  <link rel="modulepreload" crossorigin href="./assets/coach-api-BswpMHlA.js">
+  <link rel="modulepreload" crossorigin href="./assets/coach-api-BniLHQAf.js">
   <link rel="stylesheet" crossorigin href="./assets/sheets-CWCHTjCW.css">
   <link rel="stylesheet" crossorigin href="./assets/index-Csj4ZG8K.css">
 </head>
