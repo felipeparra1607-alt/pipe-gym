@@ -36,3 +36,9 @@ La ruta anterior era /grindlane-gym/. Ambas rutas pertenecen al mismo origen.
 En el mismo perfil del navegador se conservan los entrenamientos y adjuntos.
 Abre la nueva URL en línea una vez para preparar la caché sin conexión.
 Para recuperar una copia, abre Ajustes → Datos y copias → Importar copia.
+
+## Fase 6.1
+
+El plan inicial es Push el viernes, Pull el sábado y Legs el domingo. La edición pública utiliza un perfil ficticio que se identifica en Inicio. Si tu navegador ya tiene datos, se conserva su historial.
+
+Un archivo de perfil privado, importado desde Ajustes → Datos y copias → Importar copia, actualiza el plan, la altura y añade registros orientativos sin sustituir el historial propio. Este archivo se prepara por separado y nunca forma parte de la publicación.
